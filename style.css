@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #bd2c44, #622554);
+}
+
+/* Main Container */
+.game-container {
+    width: 900px;
+    height: 500px;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Players */
+.player-panel {
+    flex: 1;
+    text-align: center;
+    padding: 60px 0;
+    background: rgba(255, 255, 255, 0.25);
+    transition: 0.3s;
+}
+
+.player-panel.active {
+    background: rgba(255, 255, 255, 0.55);
+}
+
+/* Player Name */
+.player-panel h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+    text-transform: uppercase;
+}
+
+/* Total Score */
+.score {
+    font-size: 5rem;
+    color: #d33c56;
+    margin-bottom: 80px;
+}
+
+/* Current Box */
+.current-box {
+    width: 170px;
+    margin: auto;
+    padding: 15px;
+    background: #d33c56;
+    color: white;
+    border-radius: 10px;
+}
+
+.current-box p {
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.current-box h3 {
+    font-size: 2rem;
+}
+
+/* Buttons */
+.btn {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    border: none;
+    background: #ffffffde;
+    padding: 10px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+    background-color: whi;
+}
+
+.btn-new {
+    top: 30px;
+}
+
+.btn-roll {
+    bottom: 110px;
+}
+
+.btn-hold {
+    bottom: 50px;
+}
+
+/* Dice */
+.dice img {
+    position: absolute;
+    top: 170px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 80px;
+    /* background: white;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px; */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.hidden {
+    display: none;
+}
+
+/* Winner */
+.winner {
+    background: #2f2f2f !important;
+}
+
+.winner h2,
+.winner .score {
+    color: #70ff7e;
+}
+
+/* =========================
+   Tablet
+========================= */
+@media (max-width: 768px) {
+  .game-container {
+    width: 95%;
+    height: 450px;
+  }
+
+  .player-panel {
+    padding: 50px 10px;
+  }
+
+  .player-panel h2 {
+    font-size: 1.5rem;
+  }
+
+  .score {
+    font-size: 3.5rem;
+    margin-bottom: 60px;
+  }
+
+  .current-box {
+    width: 140px;
+    padding: 12px;
+  }
+
+  .current-box h3 {
+    font-size: 1.5rem;
+  }
+
+  .dice img {
+    width: 65px;
+    height: 65px;
+    top: 160px;
+  }
+
+  .btn {
+    padding: 8px 18px;
+    font-size: 13px;
+  }
+}
+
+/* =========================
+   Mobile
+========================= */
+@media (max-width: 480px) {
+  body {
+    padding: 10px;
+  }
+
+  .game-container {
+    width: 100%;
+    max-height: 700px;
+  }
+
+  .player-panel {
+    padding: 40px 5px;
+  }
+
+  .player-panel h2 {
+    font-size: 1.1rem;
+  }
+
+  .score {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+  }
+
+  .current-box {
+    width: 110px;
+    padding: 10px;
+  }
+
+  .current-box p {
+    font-size: 12px;
+  }
+
+  .current-box h3 {
+    font-size: 1.2rem;
+  }
+
+  .dice img {
+    width: 50px;
+    height: 50px;
+    top: 140px;
+  }
+
+  .btn {
+    padding: 8px 12px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+  .btn-new {
+    top: 15px;
+  }
+
+  .btn-roll {
+    bottom: 80px;
+  }
+
+  .btn-hold {
+    bottom: 30px;
+  }
+}

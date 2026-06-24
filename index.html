@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <!-- Player 1 -->
+        <div class="player-panel active player-1">
+            <h2 id="name-1">Player 1</h2>
+            <div class="score" id="score-1">0</div>
+
+            <div class="current-box">
+                <p>Current</p>
+                <h3 id="current-1">0</h3>
+            </div>
+        </div>
+
+        <!-- Player 2 -->
+        <div class="player-panel player-2">
+            <h2 id="name-2">Player 2</h2>
+            <div class="score" id="score-2">0</div>
+
+            <div class="current-box">
+                <p>Current</p>
+                <h3 id="current-2">0</h3>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <button class="btn btn-new" onclick="newGameHandler()"> New Game</button>
+
+        <!-- Dice -->
+        <div class="dice hidden" id="dice">
+            <img src="" alt="dice img">
+        </div>
+
+        <button class="btn btn-roll" onclick="rollDiceHandler()">🎲 Roll Dice</button>
+        <button class="btn btn-hold" onclick="holdDiceHandler()"> Hold</button>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
